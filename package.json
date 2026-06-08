@@ -1,0 +1,39 @@
+{
+  "name": "yt-channel-ss",
+  "version": "1.0.0",
+  "description": "YouTube kanal ekran goruntusu ve transkript ciktisi ureten kisisel arac.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "youtube",
+    "scraper",
+    "transcript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@sparticuz/chromium": "^148.0.0",
+    "framer-motion": "^12.40.0",
+    "lucide-react": "^1.16.0",
+    "next": "^16.2.6",
+    "puppeteer-core": "^25.0.4",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "youtube-transcript": "^1.3.1",
+    "zod": "^4.4.3"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,16 @@
+.next
+node_modules
+out
+dist
+.env
+.env.local
+.env*.local
+cookies.json
+docs.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dev-server.log
+dev-server.err.log
+app-preview*.jpg
